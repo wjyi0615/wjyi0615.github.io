@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wjyi0615.github.io/Justick_AI/sitemap.xml
